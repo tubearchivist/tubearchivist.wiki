@@ -9,7 +9,7 @@ Table of contents:
 * [Settings](Settings): All the configuration options
 * [Video](Video): All details of a single video and playlist navigation.
 * [Users](Users): User management admin interface
-* [Alternative Installations](AlternativeInstallation): User management admin interface
+* [Alternative Installations](https://github.com/bbilly1/tubearchivist/blob/f885965c2bd3413faa48b5d3834b78b55e12c027/docs/AlternativeInstallation.md): User management admin interface
 
 ## Getting Started
 1. [Subscribe](Channels#channels-overview) to some of your favourite YouTube channels.
