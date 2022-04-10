@@ -7,9 +7,9 @@ Table of contents:
 * [Playlists](Playlists): Browse your indexed playlists, handle playlist subscriptions
 * [Downloads](Downloads): Scanning subscriptions, handle download queue
 * [Settings](Settings): All the configuration options
-* [Video](Video): All details of a single video and playlist navigation
+* [Video](Video): All details of a single video and playlist navigation.
 * [Users](Users): User management admin interface
-* [Alternative Installations](Installation): Installation instructions for unique setups.
+* [Installation](Installation): WIP - detailed installation instructions for various platforms.
 
 ## Getting Started
 1. [Subscribe](Channels#channels-overview) to some of your favourite YouTube channels.
